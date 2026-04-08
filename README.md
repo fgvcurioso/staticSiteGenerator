@@ -1,4 +1,4 @@
-# 🚀 Python Static Site Generator (SSG)
+# 🚀 Python Static Site Generator (SSG) (from boot.dev project)
 
 A lightweight, local-first static site generator built from scratch in Python. This tool transforms raw Markdown files into a structured HTML website using custom templates and recursive directory mirroring.
 
